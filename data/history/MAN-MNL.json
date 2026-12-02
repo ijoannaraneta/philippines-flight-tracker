@@ -22055,5 +22055,231 @@
         ]
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-02T03:14:42.744Z",
+    "outboundDate": "2027-04-30",
+    "returnDate": "2027-05-22",
+    "currency": "GBP",
+    "cheapestPrice": 656,
+    "options": [
+      {
+        "airlines": [
+          "Gulf Air"
+        ],
+        "price": 656,
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "Bahrain International Airport",
+            "code": "BAH",
+            "durationMinutes": 105
+          }
+        ],
+        "totalDurationMinutes": 1115,
+        "departureTime": "2027-04-30 09:55",
+        "arrivalTime": "2027-05-01 11:30",
+        "flightNumbers": [
+          "GF 4",
+          "GF 154"
+        ]
+      },
+      {
+        "airlines": [
+          "SWISS",
+          "Philippine Airlines"
+        ],
+        "price": 832,
+        "stops": 2,
+        "layovers": [
+          {
+            "airport": "Zurich Airport",
+            "code": "ZRH",
+            "durationMinutes": 50
+          },
+          {
+            "airport": "Hong Kong International Airport",
+            "code": "HKG",
+            "durationMinutes": 85
+          }
+        ],
+        "totalDurationMinutes": 1115,
+        "departureTime": "2027-04-30 18:40",
+        "arrivalTime": "2027-05-01 20:15",
+        "flightNumbers": [
+          "LX 381",
+          "LX 138",
+          "PR 307"
+        ]
+      },
+      {
+        "airlines": [
+          "Lufthansa",
+          "Philippine Airlines"
+        ],
+        "price": 852,
+        "stops": 2,
+        "layovers": [
+          {
+            "airport": "Frankfurt Airport",
+            "code": "FRA",
+            "durationMinutes": 65
+          },
+          {
+            "airport": "Hong Kong International Airport",
+            "code": "HKG",
+            "durationMinutes": 160
+          }
+        ],
+        "totalDurationMinutes": 1165,
+        "departureTime": "2027-04-30 17:50",
+        "arrivalTime": "2027-05-01 20:15",
+        "flightNumbers": [
+          "LH 947",
+          "LH 796",
+          "PR 307"
+        ]
+      },
+      {
+        "airlines": [
+          "SWISS",
+          "Cathay Pacific"
+        ],
+        "price": 856,
+        "stops": 2,
+        "layovers": [
+          {
+            "airport": "Zurich Airport",
+            "code": "ZRH",
+            "durationMinutes": 50
+          },
+          {
+            "airport": "Hong Kong International Airport",
+            "code": "HKG",
+            "durationMinutes": 235
+          }
+        ],
+        "totalDurationMinutes": 1275,
+        "departureTime": "2027-04-30 18:40",
+        "arrivalTime": "2027-05-01 22:55",
+        "flightNumbers": [
+          "LX 381",
+          "LX 138",
+          "CX 913"
+        ]
+      },
+      {
+        "airlines": [
+          "Singapore Airlines"
+        ],
+        "price": 885,
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "Singapore Changi Airport",
+            "code": "SIN",
+            "durationMinutes": 50
+          }
+        ],
+        "totalDurationMinutes": 1080,
+        "departureTime": "2027-04-30 10:35",
+        "arrivalTime": "2027-05-01 11:35",
+        "flightNumbers": [
+          "SQ 301",
+          "SQ 914"
+        ]
+      },
+      {
+        "airlines": [
+          "Qatar Airways",
+          "Oman Air"
+        ],
+        "price": 892,
+        "stops": 2,
+        "layovers": [
+          {
+            "airport": "Hamad International Airport",
+            "code": "DOH",
+            "durationMinutes": 280
+          },
+          {
+            "airport": "Muscat International Airport",
+            "code": "MCT",
+            "durationMinutes": 535
+          }
+        ],
+        "totalDurationMinutes": 1835,
+        "departureTime": "2027-04-30 08:15",
+        "arrivalTime": "2027-05-01 21:50",
+        "flightNumbers": [
+          "QR 22",
+          "WY 662",
+          "WY 843"
+        ]
+      },
+      {
+        "airlines": [
+          "Cathay Pacific"
+        ],
+        "price": 934,
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "Hong Kong International Airport",
+            "code": "HKG",
+            "durationMinutes": 145
+          }
+        ],
+        "totalDurationMinutes": 1030,
+        "departureTime": "2027-04-30 11:10",
+        "arrivalTime": "2027-05-01 11:20",
+        "flightNumbers": [
+          "CX 216",
+          "CX 901"
+        ]
+      },
+      {
+        "airlines": [
+          "Emirates"
+        ],
+        "price": 1040,
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "Dubai International Airport",
+            "code": "DXB",
+            "durationMinutes": 125
+          }
+        ],
+        "totalDurationMinutes": 1070,
+        "departureTime": "2027-04-30 21:20",
+        "arrivalTime": "2027-05-01 22:10",
+        "flightNumbers": [
+          "EK 20",
+          "EK 334"
+        ]
+      },
+      {
+        "airlines": [
+          "Qatar Airways"
+        ],
+        "price": 1167,
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "Hamad International Airport",
+            "code": "DOH",
+            "durationMinutes": 70
+          }
+        ],
+        "totalDurationMinutes": 1020,
+        "departureTime": "2027-04-30 08:15",
+        "arrivalTime": "2027-05-01 08:15",
+        "flightNumbers": [
+          "QR 22",
+          "QR 934"
+        ]
+      }
+    ]
   }
 ]
