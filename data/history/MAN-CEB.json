@@ -18851,5 +18851,14 @@
         ]
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-05T15:49:47.211Z",
+    "outboundDate": "2027-04-30",
+    "returnDate": "2027-05-22",
+    "currency": "GBP",
+    "cheapestPrice": null,
+    "options": [],
+    "error": "SerpAPI error: Google Flights hasn't returned any results for this query."
   }
 ]
